@@ -1,0 +1,57 @@
+.container {
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: #f9fafb;
+    border-radius: 0.5rem;
+}
+
+.title {
+    font-weight: 600;
+    color: #1f2937;
+    font-size: 0.875rem;
+    margin-bottom: 0.75rem;
+}
+
+.lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+}
+
+.faixa {
+    color: #6b7280;
+}
+
+.classificacao {
+    font-weight: 500;
+}
+
+.azul {
+    color: #2563eb;
+}
+
+.verde {
+    color: #16a34a;
+}
+
+.amarelo {
+    color: #ca8a04;
+}
+
+.laranja {
+    color: #ea580c;
+}
+
+.vermelho {
+    color: #dc2626;
+}
+
+.vermelhoEscuro {
+    color: #991b1b;
+}
